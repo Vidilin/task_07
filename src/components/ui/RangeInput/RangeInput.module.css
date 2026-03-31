@@ -1,0 +1,24 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.value {
+    color: #2563eb;
+}
+
+.slider {
+    width: 100%;
+}
+
+.input {
+    width: 80px;
+    margin-left: 10px;
+}
